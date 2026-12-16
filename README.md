@@ -1,7 +1,6 @@
 # My first repo
-Learning Git and GitHub
+Learning Git and GitHub step by step
 Line from main
-Line from featureGoal: get a VLSI physical design job
-Learning Git step by step
-Line from main
-Line from featureGoal: get a robotics job
+Line from feature
+Goal: get a robotics job
+Goal: get a VLSI physical design job
